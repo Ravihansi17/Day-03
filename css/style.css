@@ -2,6 +2,7 @@
     background-color: green;
     color: white;
     text-align: center;
+    cursor: default;
 }
 
 p{
@@ -16,11 +17,43 @@ body{
     property: value;
 } */
 
-.bg-red-color{
-    background-color: red;
+.bg-red-h1{
+    background-color: #ff0000;
+    color: white;
+    text-align: center;
+    /* padding-left: 50px;
+    padding-right: 50px;
+    padding-top: 50px;
+    padding-bottom: 50px; */
+    /* padding: 20px 50px 60px 200px; */
+
+    padding: 50px; 
+    border: 5px solid black;
+    border-radius: 50px;
+    border-style: dashed ;
+
+    margin: 50px;
+
 }
 
-.bg-blue-color{
+.bg-blue-h1{
     background-color: blue;
+    color: white;
+    font-family: fantasy;
+    font-size: small;
+    text-align: center;
+    letter-spacing: 5ch;
+    text-decoration: underline dashed;
 }
+
+#pg-background{
+    background-color: blueviolet;
+    color: black;
+}
+
+/* *{
+    background-color: black;
+    margin: 0;
+    padding: 0;
+} */
 
