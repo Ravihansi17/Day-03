@@ -1,5 +1,26 @@
-h1 {
-            background-color: green;
-            color: white;
-            text-align: center;
-        }
+/* h1 {
+    background-color: green;
+    color: white;
+    text-align: center;
+}
+
+p{
+    background-color: brown;
+}
+
+body{
+    background-color: black;
+}*/
+
+/* selector{
+    property: value;
+} */
+
+.bg-red-color{
+    background-color: red;
+}
+
+.bg-blue-color{
+    background-color: blue;
+}
+
