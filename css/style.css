@@ -48,12 +48,24 @@ body{
 
 #pg-background{
     background-color: blueviolet;
-    color: black;
+    
 }
 
-/* *{
-    background-color: black;
+ *{
     margin: 0;
     padding: 0;
-} */
+} 
 
+body{
+    background-image: url('../img/background-image.jpg');
+    background-size: cover; 
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-position: center;
+}
+
+.pg02-background{
+    background-color:aquamarine;
+    margin: 20px; 
+    padding: 10px;
+}
